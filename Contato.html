@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contato</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Formulário Para Contato</h1>
+
+  <form id="contato" novalidate>
+    <label class="campo">
+      <p>Nome</p>
+      <input type="text" class="nome" name="nome" placeholder="Escreva seu nome">
+    </label>
+
+    <label class="campo">
+      <p>E-mail</p>
+      <input type="text" class="email" name="email" placeholder="Escreva seu e-mail">
+    </label>
+
+    <label class="campo">
+      <p>Mensagem</p>
+      <textarea name="mensagem" id="mensagem" placeholder="Escreva a sua mensagem" class="mensagem" maxlength="320"></textarea>
+    </label>
+
+    <button type="submit">Enviar</button>
+
+    <!-- Área para mensagens -->
+    <div id="mensagens" class="aviso" role="alert" aria-live="polite" style="display:none;"></div>
+  </form>
+
+    <ul class="link_portfolio">
+        <li><a href="index.html">Sobre Mim</a></li>
+        <li></li><a href="Formação.html">Formação</a></li>
+        <li class="selecionado"><a href="Portifolio.html">Portifólio</a></li>
+        <li><a href="Contato.html">Contato</a></li>
+    </ul> 
+  <script src="script.js" defer></script>
+</body>
+</html>
